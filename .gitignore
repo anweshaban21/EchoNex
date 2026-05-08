@@ -1,0 +1,118 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials.json
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# VS Code / IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# AI / ML Models
+# =========================
+models/
+checkpoints/
+outputs/
+runs/
+wandb/
+
+# HuggingFace / transformers
+.cache/
+hf_cache/
+huggingface_cache/
+
+# =========================
+# Vector DB / Embeddings
+# =========================
+faiss_index/
+vector_store/
+chromadb/
+*.faiss
+*.pkl
+
+# =========================
+# Audio files
+# =========================
+*.wav
+*.mp3
+*.ogg
+recordings/
+
+# =========================
+# PDFs / uploads
+# =========================
+uploads/
+temp/
+tmp/
+
+# =========================
+# Node / frontend
+# =========================
+node_modules/
+.next/
+dist/
+
+# =========================
+# Docker
+# =========================
+*.tar
+
+# =========================
+# Testing
+# =========================
+.pytest_cache/
+coverage/
+htmlcov/
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/secrets.toml
+
+# =========================
+# Mac/Linux temp
+# =========================
+*.swp
+*.swo
